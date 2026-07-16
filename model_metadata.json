@@ -1,0 +1,40 @@
+{
+  "project_title": "Agentic AI-Based Early-Stage Diabetes Risk Screening",
+  "model_name": "Random Forest",
+  "features": [
+    "age",
+    "gender",
+    "polyuria",
+    "polydipsia",
+    "sudden_weight_loss",
+    "weakness",
+    "polyphagia",
+    "genital_thrush",
+    "visual_blurring",
+    "itching",
+    "irritability",
+    "delayed_healing",
+    "partial_paresis",
+    "muscle_stiffness",
+    "alopecia",
+    "obesity"
+  ],
+  "target": "class",
+  "class_mapping": {
+    "0": "Negative",
+    "1": "Positive"
+  },
+  "risk_thresholds": {
+    "low_upper": 0.4,
+    "moderate_upper": 0.7,
+    "high_lower": 0.7
+  },
+  "test_metrics": {
+    "Accuracy": 0.8823529411764706,
+    "Precision": 0.967741935483871,
+    "Recall": 0.8571428571428571,
+    "F1 Score": 0.9090909090909091,
+    "ROC AUC": 0.9660714285714285
+  },
+  "disclaimer": "Educational screening prototype only. Not intended for medical diagnosis."
+}

@@ -1,0 +1,14 @@
+# SWE402 Early-Stage Diabetes Risk Screening API
+
+This project deploys a trained machine-learning pipeline through FastAPI.
+
+## Endpoints
+
+- `GET /`
+- `GET /health`
+- `POST /predict`
+- `GET /docs`
+
+## Disclaimer
+
+This is an educational screening prototype and is not a medical diagnostic system.
