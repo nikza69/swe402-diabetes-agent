@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.vscode/
+test_model.py
+prepared_diabetes_dataset.csv
