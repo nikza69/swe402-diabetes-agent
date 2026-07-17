@@ -1,7 +1,29 @@
+# Python
 venv/
+.venv/
 __pycache__/
-*.pyc
+*.py[cod]
+*.pyo
+
+# Secrets
 .env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# IDE
 .vscode/
-test_model.py
-prepared_diabetes_dataset.csv
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Logs and caches
+*.log
+.pytest_cache/
+.ipynb_checkpoints/
+
+# n8n credentials or local configuration
+.n8n/
